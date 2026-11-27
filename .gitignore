@@ -1,0 +1,34 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+.vs/
+.idea/
+*.pdb
+*.mdb
+*.apk
+*.aab
+crashlytics-build.properties
+TestResults*.xml
+
+# Ban build chay thu (BuildGame.bat)
+/Build/
+
+# Tai ve tam, goi phat hanh, ket qua test
+/Downloads_tmp/
+/Release/
+/*.zip
+/test-results.xml

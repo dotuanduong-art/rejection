@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78857e62bd84ff641937c6547f4fdbac, type: 3}
+  m_Name: Tutorial_Lok
+  m_EditorClassIdentifier: Rejection.Core::Rejection.Core.TutorialScriptData
+  deckTopOrder:
+  - will_try
+  - will_try
+  - will_try
+  - will_grip
+  - will_grip
+  - med_coldpack
+  - will_brace
+  - will_grip
+  - will_try
+  - will_brace
+  rounds:
+  - plays:
+    - cardId: will_grip
+      slot: 0
+    cues:
+    - deal
+    - push_card
+    - tap_table
+  - plays:
+    - cardId: will_try
+      slot: 0
+    - cardId: will_grip
+      slot: 0
+    cues:
+    - show_drawn
+    - tap_table

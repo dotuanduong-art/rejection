@@ -1,0 +1,6 @@
+{
+    "name": "Rejection.Core",
+    "rootNamespace": "Rejection.Core",
+    "references": [],
+    "autoReferenced": true
+}

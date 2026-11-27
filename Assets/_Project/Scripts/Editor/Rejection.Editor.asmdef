@@ -1,0 +1,7 @@
+{
+    "name": "Rejection.Editor",
+    "rootNamespace": "Rejection.EditorTools",
+    "references": ["Rejection.Core", "Rejection.Runtime", "Unity.TextMeshPro"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

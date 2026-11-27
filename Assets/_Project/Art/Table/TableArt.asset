@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e521bc2e7b6357c428ad4be7ce9742ba, type: 3}
+  m_Name: TableArt
+  m_EditorClassIdentifier: Rejection.Runtime::Rejection.TableArt
+  tableWood: {fileID: 2800000, guid: 4a9be78ea43141042872c88c69fb10ac, type: 3}
+  traySteel: {fileID: 2800000, guid: d0a9195cc19d2e34fb205914dc31d116, type: 3}
+  cloth: {fileID: 2800000, guid: d6598ae1f2469d847baea8a81d69537e, type: 3}
+  skinStitched: {fileID: 2800000, guid: cb5109afb31fec4469d87155ceb46f85, type: 3}
+  hoodie: {fileID: 2800000, guid: 9a5f18833e8617645a12e7939d4ee465, type: 3}
+  chartPaper: {fileID: 2800000, guid: 8fc670bcb4ca4ec4e871b802e5fbf6b7, type: 3}
+  slotPrints:
+  - {fileID: 2800000, guid: 59ba00fddd12482409a8aa601e8568d2, type: 3}
+  - {fileID: 2800000, guid: 017eadb9745ac5941a2e22a23ef3fc1e, type: 3}
+  - {fileID: 2800000, guid: eb2da7610332ddf41bfc386fb1b944d3, type: 3}
+  - {fileID: 2800000, guid: 3364dd9facd3293408eb98e450a6b7bd, type: 3}
+  - {fileID: 2800000, guid: a144047769de9e146a571853c54e22a8, type: 3}
+  bloodSplatter: {fileID: 2100000, guid: 62e5fb0839a4ea148ac5d6f605b6b993, type: 2}
+  bloodSmear: {fileID: 2100000, guid: 4370cf41e496f954e9704e934211515f, type: 2}
+  bodyFont: {fileID: 11400000, guid: a1459e9a9a35cbf4a87c1bc5884dc867, type: 2}
+  scrawlFont: {fileID: 11400000, guid: d2fd818111290c948ac7980e834284a2, type: 2}

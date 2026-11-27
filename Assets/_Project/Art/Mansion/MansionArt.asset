@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30a904be881906c47bb42e4044595ed2, type: 3}
+  m_Name: MansionArt
+  m_EditorClassIdentifier: Rejection.Runtime::Rejection.MansionArt
+  wallpaper: {fileID: 2800000, guid: d41f72fda308716498883234a047e430, type: 3}
+  floor: {fileID: 2800000, guid: b13917acd23320449b27fa5d9c076aec, type: 3}
+  ceiling: {fileID: 2800000, guid: 69b89b7259f54184d9871c6a081eafd9, type: 3}
+  door: {fileID: 2800000, guid: 684812286298984419faf677427b7c9c, type: 3}
+  painting: {fileID: 2800000, guid: e1da2aa8b74d62544ac4c2661dda9d7a, type: 3}
+  bookCover: {fileID: 2800000, guid: 63f9b6c3118956649b1ca6e1c476c043, type: 3}
+  bookPage: {fileID: 2800000, guid: bac9c9da8f5ce3941b0c6e56dfbd54e8, type: 3}
+  ambience: {fileID: 8300000, guid: 1dfcb7aeee30aeb4089e75e9da8ca297, type: 3}
+  sting: {fileID: 8300000, guid: b4a90b97a225973428bdb92ea5e3e1db, type: 3}
+  swell: {fileID: 8300000, guid: 9b2afe2db59f1f54aa067a52428f9497, type: 3}
+  doorLocked: {fileID: 8300000, guid: b13ee41df17b64844a3ba0a7e4b94af8, type: 3}
+  doorOpen: {fileID: 8300000, guid: a93ae63623ed84f4fb73620fc1ffa534, type: 3}
+  bang: {fileID: 8300000, guid: 805a713041f3a664dbc0fa2860547d88, type: 3}
+  lullaby: {fileID: 8300000, guid: 0224dfdf4bdd5094fb06d4a3f7996da9, type: 3}
+  potFall: {fileID: 8300000, guid: ad8c31e4a9aa29f469367cb408817dd8, type: 3}
+  wallWhisper: {fileID: 8300000, guid: 4e503c7a4c7fc7648a5956c6ab2a464f, type: 3}
+  earWhisper: {fileID: 8300000, guid: bcbdc5219fcdca047a6c961bb644fbb4, type: 3}
+  appleBite: {fileID: 8300000, guid: b6b06c9bbc9183640b4ad6b35edda276, type: 3}
+  clothTear: {fileID: 8300000, guid: 4a23e2c9b82a591419b92e43c511edca, type: 3}
+  paperRustle: {fileID: 8300000, guid: 2222302c3f5bd7c47aacb0a34fe007a2, type: 3}
+  pillGulp: {fileID: 8300000, guid: 652373f5480af2e47aeb87f5eb4c8613, type: 3}
+  fridgeOpen: {fileID: 8300000, guid: 1281290fb833c00428da9580eb3fbfdf, type: 3}
+  clockTick: {fileID: 8300000, guid: 64c20b244baae5946b5f5e26cfcc2e2b, type: 3}
+  rain: {fileID: 8300000, guid: e86fba0534806b84b8987a936a5992ea, type: 3}
+  lampPop: {fileID: 8300000, guid: 3995abdd717110b4ca058f81ded8a539, type: 3}
+  shopAmbience: {fileID: 8300000, guid: aa06d3fa04f5332449d608a48e8bd100, type: 3}
+  steps:
+  - {fileID: 8300000, guid: d878ca61154c73a438c1019035ec0697, type: 3}
+  - {fileID: 8300000, guid: 5841df0dd10cf9c449bf16abc9eb574f, type: 3}
+  mirrorFace: {fileID: 2800000, guid: 58ae71cd11f5db54abbcb1392ad24555, type: 3}
+  memoryPatch1: {fileID: 2800000, guid: cf6a14939474b454ca867db6856de9bd, type: 3}
+  chair: {fileID: 919132149155446097, guid: 57b6bc25d36944c4c9bc4f463bc80a57, type: 3}
+  couch: {fileID: 919132149155446097, guid: 701493252b8f440429b62ce685b27752, type: 3}
+  fridge: {fileID: 919132149155446097, guid: 318b1ca3563131b4ba150a1fc33f8391, type: 3}
+  mattress: {fileID: 919132149155446097, guid: f22b77dc6550dae42998c498895e4ef0, type: 3}
+  shelf: {fileID: 919132149155446097, guid: 52152751735155c4891007266fa90caa, type: 3}
+  vase: {fileID: 919132149155446097, guid: 12239cbef9031f443ada2909625a807d, type: 3}
+  desmond: {fileID: 919132149155446097, guid: ba812a382b6b59940baf8c32c80dc58f, type: 3}
+  chairTex: {fileID: 2800000, guid: e0a4dc06196ac924eb57e8a0bc8dca42, type: 3}
+  couchTex: {fileID: 2800000, guid: ac6fda2598a764f4c8bb541d2f62a1f4, type: 3}
+  fridgeTex: {fileID: 2800000, guid: 89321f5be7b65eb4889a8bbfa03b3e18, type: 3}
+  mattressTex: {fileID: 2800000, guid: 60afc2a9fda15684587ec64957d75b21, type: 3}
+  shelfTex: {fileID: 2800000, guid: f0a009088bed8fe49aaa1ffd21cf63bd, type: 3}
+  vaseTex: {fileID: 2800000, guid: 3161b58c94f33d6479f0488f4c31b68e, type: 3}
+  desmondTex: {fileID: 2800000, guid: 752163d8f14837842a93aecf77b953d4, type: 3}
+  kenney:
+  - {fileID: 919132149155446097, guid: ade6b9b0361a4184398769d43af5eb82, type: 3}
+  - {fileID: 919132149155446097, guid: 7f384d8277bbfad4bb0c7da07856f67c, type: 3}
+  - {fileID: 919132149155446097, guid: e0bc9d7c1c179fb4194fa8911c1363f0, type: 3}
+  - {fileID: 919132149155446097, guid: ef2a3e1b09a23624aa8dba7357d463d5, type: 3}
+  - {fileID: 919132149155446097, guid: 3066e6b1ccc812d4da14c26eff26815c, type: 3}
+  - {fileID: 919132149155446097, guid: 8ad8d72503c51dc44a49a3185fd59cf3, type: 3}
+  - {fileID: 919132149155446097, guid: 2e3324041ed6ed84f87f49a435ed10ea, type: 3}
+  - {fileID: 919132149155446097, guid: a18ba7d53f1f8fa4b9ca8e7456980272, type: 3}
+  - {fileID: 919132149155446097, guid: 69265150b21ee7b47ac92eab5a1211b4, type: 3}
+  - {fileID: 919132149155446097, guid: feda5a528ba81854f86a8a94bf055d52, type: 3}
+  - {fileID: 919132149155446097, guid: 5b6feea9214384a41a351cd08882c610, type: 3}
+  - {fileID: 919132149155446097, guid: 2026cdc58ca34b2409f71cfd76a1487a, type: 3}
+  - {fileID: 919132149155446097, guid: 0c15bc301a4d1734e979a9d372f4f2a9, type: 3}
+  - {fileID: 919132149155446097, guid: bc6aad70b74aa454896b6afbbe9fca77, type: 3}
+  - {fileID: 919132149155446097, guid: 783b1d2eef9c08f488c9fa58106454d3, type: 3}
+  - {fileID: 919132149155446097, guid: 3f54d31b8ef67d949b2287e6afe1cacf, type: 3}
+  - {fileID: 919132149155446097, guid: f9ee634a7375f754098e755732d482ab, type: 3}
+  - {fileID: 919132149155446097, guid: 31c7df2ad82e7d04388d8e6453e52419, type: 3}
+  foodTex: {fileID: 2800000, guid: 9bbc0be193fe8114896c191eb2ba8cd3, type: 3}

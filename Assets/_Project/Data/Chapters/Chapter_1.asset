@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4548af45b9b885241b331d843653d52d, type: 3}
+  m_Name: Chapter_1
+  m_EditorClassIdentifier: Rejection.Core::Rejection.Core.ChapterData
+  number: 1
+  openSlots: 00000000i
+  slotsToWin: 1
+  opponent: {fileID: 11400000, guid: f0f20787065cedd4a9b0b04c516fade1, type: 2}
+  startingDeck:
+  - card: {fileID: 11400000, guid: 60b60c75bad42ea438a61f11f55714ad, type: 2}
+    count: 4
+  - card: {fileID: 11400000, guid: a7fdacc8faeb19c449a1acbb9ee28f9c, type: 2}
+    count: 4
+  - card: {fileID: 11400000, guid: dd6e817f087819c4d98b80b086da17f7, type: 2}
+    count: 3
+  - card: {fileID: 11400000, guid: c3c8dcc6f0fa24f47aa40dfa8434661a, type: 2}
+    count: 1
+  - card: {fileID: 11400000, guid: 26e0dacfbc69d53498d1e832d4ebac93, type: 2}
+    count: 1
+  - card: {fileID: 11400000, guid: b814dbad37a40cb47908ab4c3118e6f5, type: 2}
+    count: 2
+  - card: {fileID: 11400000, guid: abf61b5f297c1c64ab69f4a68ea46bde, type: 2}
+    count: 1
+  - card: {fileID: 11400000, guid: 6b92c299eaae66d49b14152c16a45695, type: 2}
+    count: 1
+  - card: {fileID: 11400000, guid: b88d9f3cff8f6004098c1185ce9dcd88, type: 2}
+    count: 1
+  - card: {fileID: 11400000, guid: 868ef6072321217408b93b21c1bbe4d1, type: 2}
+    count: 2
+  worldCardPickupIds: []
+  showNumbers: 0
