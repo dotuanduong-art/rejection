@@ -54,12 +54,12 @@ namespace Rejection.EditorTools
             // Mansion: tối, sương đen; hình khối do MansionGreybox dựng lúc chạy.
             var mansion = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
             RenderSettings.ambientMode = AmbientMode.Flat;
-            RenderSettings.ambientLight = new Color(0.11f, 0.1f, 0.1f);
+            RenderSettings.ambientLight = new Color(0.16f, 0.145f, 0.14f);
             RenderSettings.fog = true;
             RenderSettings.fogMode = FogMode.Linear;
             RenderSettings.fogColor = Color.black;
-            RenderSettings.fogStartDistance = 5f;    // ART_STYLE: sương 6–10 m; bắt đầu sớm hơn chút cho tối
-            RenderSettings.fogEndDistance = 10f;
+            RenderSettings.fogStartDistance = 6f;
+            RenderSettings.fogEndDistance = 13f;
             var g = new GameObject("Mansion").AddComponent<MansionGreybox>();
             g.art = art;
             g.cardBack = CardArt.Back;

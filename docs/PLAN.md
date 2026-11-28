@@ -715,3 +715,7 @@ Sau khi bạn duyệt: chép kế hoạch này vào `docs/PLAN.md` (mục "Kế 
 - 85 câu (`Assets/_Project/Audio/Voice/ch1/manifest.tsv`: id, câu phụ đề, người nói, prompt). `VoiceBankBuilder` gom thành `Resources/VoiceBank.asset`; `GameUI.Line/Say/Choose` tự tra giọng theo chính câu phụ đề (bỏ thẻ, bỏ phần `(...)`). Sửa câu thoại thì phải sửa cột 2 manifest và tạo lại clip, không thì câu đó im.
 - Không lồng: tiếng động trong ngoặc, lời dẫn (thắng/thua trận, Lộc im lặng), Nội quy, Sách Khâu, ending.
 - SFX ElevenLabs mới: bàn bài (tim, gõ, lật, khâu, rút), nền giấc mơ, cắn táo, xé gối, nuốt thuốc, mở tủ lạnh, lật giấy, đồng hồ, mưa cửa sổ (3D), nền tiệm giày, đèn nổ (cú tắt đèn tầng 2), nhạc menu.
+
+> **28/11/2026:** luồng chương 1 đã viết lại theo Cốt truyện V4.1, xem `docs/V4_1_CHUONG1_CHENH_LECH.md`. Các mục cũ nói về ăn táo, uống thuốc, khâu cổ tay ở trên đã lỗi thời.
+
+> Scare map và quy tắc giãn cách: `docs/PACING.md`.

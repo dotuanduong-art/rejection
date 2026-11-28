@@ -13,6 +13,8 @@ namespace Rejection
         public string lockedLine = "Khóa rồi.";
         public AudioClip lockedClip, openClip;
         public Transform hinge;
+        /// Kịch bản bắt lấy cú bấm lúc cửa còn khóa (vd. gõ cửa phòng Lộc); trả true thì bỏ qua câu "Khóa rồi".
+        public System.Func<bool> lockedUse;
         bool open, busy;
 
         public bool Unlocked => !string.IsNullOrEmpty(unlockFlag) && GM != null && GM.Save.HasFlag(unlockFlag)
@@ -38,6 +40,7 @@ namespace Rejection
             if (busy) return;
             if (!Unlocked)
             {
+                if (lockedUse != null && lockedUse()) return;
                 GameUI.I.Say(lockedLine);
                 if (lockedClip != null) AudioSource.PlayClipAtPoint(lockedClip, transform.position);
                 StartCoroutine(Rattle());
@@ -46,6 +49,9 @@ namespace Rejection
             open = !open;
             StartCoroutine(Swing(open ? -95 : 0, true));
         }
+
+        /// Kịch bản làm cửa rung (Lộc đập từ bên trong); đang xoay/rung dở thì bỏ qua.
+        public void Shake() { if (!busy) StartCoroutine(Rattle()); }
 
         IEnumerator Rattle()
         {

@@ -33,7 +33,7 @@ n32	Tranh vẽ một người ghép từ nhiều mảnh, đường khâu chằng
 n33	Mình đứng chỗ nào, mắt nó cũng nhìn theo.	N	[whispering] 我站在哪儿，它的眼睛就跟到哪儿。
 n34	Bàn bảy ghế. Bọn mình đi có sáu người.	N	[slow, uneasy] 七把椅子。我们一共才六个人。
 n35	Ghế đầu bàn bị kéo lệch ra, như vừa có ai đứng dậy.	N	[whispering] 主位的椅子被拉开了，好像刚有人站起来。
-n36	Ảnh gia đình. Ông Đức, một người đàn bà, một thằng bé.	N	[quiet] 全家福。董医生，一个女人，一个小男孩。
+n36	Ảnh gia đình. Ông Đức, một người đàn bà, một bé gái.	N	[quiet] 全家福。董医生，一个女人，一个小女孩。
 n37	Mặt người đàn bà bị cạo nát, cạo sâu tới lớp giấy.	N	[disturbed, whispering] 那个女人的脸被刮烂了，一直刮到纸底。
 n38	Ô cửa này bị xây bít bằng gạch.	N	[curious] 这扇门被砖封死了。
 n39	Vữa còn mới. Ai đó vừa trát gần đây thôi.	N	[uneasy] 灰浆还是新的。最近才有人抹过。
@@ -83,3 +83,74 @@ l03	Êm! Êm thật mày ạ!	L	[excited, childlike] 软！真的好软啊！
 l04	Cảm ơn. (ngừng) Mày tốt với tao quá. Từ bé đến giờ.	L	[warm, sincere] 谢谢。[pause] 你对我太好了。从小到大都是。
 w01	Ăn của người âm rồi nhé.	W	[whispering, close, eerie, amused] 吃了阴间的东西了哦。
 w02	Áo của con, cả làng che chở...	W	[singing softly, lullaby, sorrowful] 孩子的衣裳……全村来护着……
+n68	Viết cái gì thế này... nhà này có ma à?	N	[uneasy, reading to himself] 这写的是什么……这房子闹鬼吗？
+n69	Đồng hồ dừng ở chín giờ mười bảy.	N	[quiet, puzzled] 钟停在九点十七分。
+n70	Kim giây không nhúc nhích. Như ai đó giữ nó lại.	N	[low, uneasy] 秒针一动不动。像有人把它按住了。
+n71	Cả đêm không ai quay lại. Mấy đứa kia... đang nằm ở đâu trong cái nhà này?	N	[tired, worried, to himself] 一整晚都没人回来。其他人……到底躺在这房子的哪里？
+n72	Ai đấy? Ai gọi tôi?	N	[startled, calling out nervously] 谁？谁在叫我？
+n73	...Chắc mình nghe nhầm.	N	[whispering, unconvinced] ……应该是我听错了。
+n74	Hành lang này... dài thế này từ bao giờ?	N	[breathing fast, disoriented] 这条走廊……什么时候变得这么长了？
+n75	Tiếng gõ. Ba tiếng. Ở đâu đó phía trước.	N	[whispering, listening] 敲门声。三下。就在前面某个地方。
+n76	Hết rồi. Mọi thứ lại như cũ.	N	[exhales, relieved but shaken] 结束了。一切又恢复原样了。
+n77	Trong gương, sau lưng mình... có một cái tiểu sành.	N	[frozen, whispering in fear] 镜子里，我身后……有一个骨坛。
+n78	Phòng khám...? Mình vừa ở trên lầu cơ mà.	N	[groggy, confused] 诊所……？我刚才明明在楼上的。
+n79	Ai đang hát... trên gác xép?	N	[whispering, scared] 谁在唱歌……在阁楼上？
+n80	Cái gì vừa rồi... không phải ký ức của mình.	N	[shaken, breathless] 刚才那是什么……那不是我的记忆。
+n81	Lộc?! Mày ở trong đó à?	N	[shocked, rushing to the door] 阿禄？！你在里面吗？
+n82	Ông bác sĩ bảo mọi người đang nghỉ ở phòng khác...	N	[confused, unsure] 那个医生说大家都在别的房间休息……
+n83	Kẹt cứng. Lộc ơi, mày còn đấy không?	N	[straining, then calling softly] 卡死了。阿禄，你还在吗？
+n84	Hộp giày... đôi mình mua cho Lộc. Sao lại nằm ở đây?	N	[surprised, quiet] 鞋盒……是我给阿禄买的那双。怎么会在这里？
+n85	Trên nắp hộp có ba vạch, khắc bằng móng tay.	N	[softly, remembering] 盒盖上有三道划痕，是用指甲刻的。
+n86	Lộc. Tao đây.	N	[quietly, close to the door] 阿禄。是我。
+n87	Lộc! Mày còn sống... Tao cứ tưởng...	N	[overwhelmed, voice cracking with relief] 阿禄！你还活着……我还以为……
+n88	Giày của mày này. Đi vào rồi ra khỏi đây.	N	[urgent, gentle] 你的鞋在这。穿上，我们离开这里。
+n89	Không sao. Có tao đây rồi.	N	[soft, reassuring] 没事的。有我在。
+n90	Mày lạnh thế... Mày bị làm sao?	N	[worried, unsettled] 你怎么这么冷……你怎么了？
+n91	Mình ngủ thiếp đi ở đây à... Lộc?	N	[groggy, waking, then calling out] 我在这里睡着了吗……阿禄？
+n92	Sợi chỉ đỏ quấn quanh cổ tay. Thắt nút từ lúc nào?	N	[quiet, bewildered] 手腕上缠着一根红线。什么时候打的结？
+n93	Đôi giày để lại ngay ngắn. Lộc đi đâu rồi?	N	[hollow, lost] 鞋子摆得整整齐齐。阿禄去哪了？
+n94	Mảnh vải áo, rách toạc. Áo Lộc mặc hôm đi núi.	N	[low, saddened] 一块撕烂的衣服布料。是阿禄上山那天穿的衣服。
+n95	Mép rách còn ướt. Mùi mưa.	N	[whispering, uneasy] 破口还是湿的。有雨的味道。
+n96	Chỗ này từng treo một bức tranh. Vệt bạc màu còn in hình sóng biển.	N	[quiet, observing] 这里以前挂过一幅画。褪色的印子上还留着海浪的形状。
+n97	Lộc hay bảo lớn lên sẽ ra biển ở.	N	[wistful, faint smile] 阿禄总说长大了要去海边住。
+n98	Ảnh chụp hồi bé. Cả bọn sáu đứa... không, bảy.	N	[slowly, counting, unsettled] 小时候的合照。我们六个……不，七个。
+n99	Đứa thứ bảy mờ hết mặt. Một đứa con gái. Ai đây?	N	[whispering, chilled] 第七个人的脸全糊了。是个女孩。这是谁？
+n100	Một mảnh khăn len cũ, mép còn vết chỉ. Khăn của mình... hồi bé mình quàng nó suốt.	N	[stunned, soft, remembering] 一块旧毛线围巾，边上还有线头。是我的围巾……小时候我一直围着它。
+n101	Sao nó lại nằm trong gối nhà này?	N	[uneasy, quiet] 它怎么会在这家的枕头里？
+n102	Tủ lạnh trống trơn. Chỉ có một chai nước.	N	[disappointed] 冰箱空空的。只有一瓶水。
+n103	Mùi gì lạ thế... như thịt để lâu.	N	[sniffs, disgusted] 什么怪味……像放久了的肉。
+d13	Các cậu ấy đang nghỉ ở mấy phòng khác. Đừng lo.	D	[calm, reassuring, slightly evasive] 他们在别的房间休息。别担心。
+d14	Gãy, rách, dập đủ cả. Nằm yên vài hôm là đỡ.	D	[flat, clinical] 骨折、撕裂、挫伤都有。躺几天就好了。
+d15	Bão chưa tan, đường xuống núi bị lấp. Cậu cứ nằm nghỉ đi.	D	[calm, firm] 暴风雨还没停，下山的路被堵了。你好好躺着休息吧。
+l05	Nhân! Nhân ơi! Mày đấy à?	L	[muffled, desperate, calling through a door] 阿仁！阿仁！是你吗？
+l06	Tao tỉnh dậy đã ở đây rồi. Cửa không mở được. Tối lắm.	L	[muffled, scared, through a door] 我醒来就在这里了。门打不开。好黑。
+l07	Tao chỉ nhớ đôi giày mày mua cho tao. Tao đi nó lên núi mà. Giờ chân trần, lạnh lắm.	L	[muffled, shivering, plaintive] 我只记得你给我买的那双鞋。我穿着它上山的。现在光着脚，好冷。
+l08	Tao vẫn đây. Đừng bỏ tao lại nhé.	L	[muffled, pleading quietly] 我还在。别丢下我啊。
+l09	Đứa nào? Mai tao xử nó.	L	[young boy, angry, protective] 谁干的？明天我去收拾他。
+l10	Sau này có chuyện gì, cứ gọi tao.	L	[young boy, warm, sincere] 以后有什么事，就叫我。
+l11	Gõ cửa ba cái. Ba cái là tao biết mày.	L	[young boy, playful, conspiratorial] 敲门三下。三下我就知道是你。
+l12	Tưởng gì? Tao vẫn đây mà.	L	[distant, oddly calm] 以为什么？我不是还在这嘛。
+l13	Tao nhớ tao đang lái. Mưa to lắm. Có cái gì lao ra giữa đường, tao đạp phanh...	L	[slow, dazed, remembering] 我记得我在开车。雨好大。有什么东西冲到路中间，我踩了刹车……
+l14	Rồi không nhớ gì nữa.	L	[quiet, empty] 然后就什么都不记得了。
+l15	Lạnh lắm, Nhân ạ. Ngồi với tao một lúc đi.	L	[whispering, cold, sad] 好冷啊，阿仁。陪我坐一会儿吧。
+w03	Nhân ơi...	W	[whispering, distant, eerie, drawn out] 阿仁……
+w04	Ngủ đi con. Áo của con, mẹ khâu xong rồi.	W	[softly, tender, half-singing, sorrowful] 睡吧孩子。你的衣服，妈妈缝好了。
+n104	Đèn pin... vẫn còn sáng.	N	[quiet, mildly surprised] 手电筒……还能亮。
+n105	Vừa nãy... có người đứng ở đó.	N	[shaken, whispering, unsure] 刚才……那里站着一个人。
+n106	Có ai đi sau mình à?	N	[stops, holding breath, whispering] 有人……跟在我后面吗？
+n107	Dấu chân trần... còn ướt.	N	[low, uneasy, staring at the floor] 光脚的脚印……还是湿的。
+d16	Tôi là bác sĩ. Bệnh nhân không ra khỏi phòng sau khi tắt đèn.	D	[calm, cold, very close, almost tender] 我是医生。熄灯以后，病人不许离开房间。
+d17	...Ai đấy?	D	[low, suspicious, into the dark] ……谁在那儿？
+n108	Ông ta... đưa mình về tận giường à?	N	[groggy, confused, unsettled] 他……把我一路送回床上了？
+n109	Trên tủ có viên pin. Ai để đây vậy?	N	[quiet, uneasy] 柜子上有一节电池。谁放在这儿的？
+n110	Tiếng giày... ông ta còn ở ngoài hành lang.	N	[whispering, holding breath] 皮鞋声……他还在走廊里。
+n111	Suỵt... có người đang tới.	N	[urgent whisper] 嘘……有人过来了。
+n112	Cái khóa ba số. Bên dưới khắc hai chữ: "Giờ ấy".	N	[quiet, reading slowly] 一把三位数的密码锁。下面刻着两个字：“那时”。
+n113	Giờ ấy... giờ nào?	N	[murmuring, puzzled] 那时……是什么时候？
+n114	Giờ ấy... cái đêm đó là mấy giờ nhỉ.	N	[thinking aloud, quiet] 那时……那天晚上，是几点来着。
+n115	Hình như có cái đồng hồ nào đứng im...	N	[slow, remembering] 好像有哪个钟……一直停着不走……
+n116	Tay mình... vẫn còn ấm.	N	[soft, relieved, looking at his hand] 我的手……还是暖的。
+n117	Tay mình lạnh ngắt... như không còn là tay mình.	N	[shaky, frightened, quiet] 我的手冰凉……好像已经不是我的手了。
+l16	Đứng dậy. Có tao kéo.	L	[young, warm, gruff kindness] 起来。我拉你。
+n118	Bóng đèn nổ tung. Mảnh kính văng tới tận mặt bàn.	N	[quiet, looking at broken glass] 灯泡炸开了。玻璃碎片一直溅到了桌面上。
+n119	Không ai quét dọn. Như thể chẳng ai còn ngồi ăn ở đây nữa.	N	[low, eerie] 没人打扫。好像再也没人坐在这里吃饭了。

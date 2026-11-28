@@ -149,12 +149,24 @@ namespace Rejection
         /// Một dòng độc thoại của Hans, tự mờ đi sau vài giây.
         public void Say(string line, float seconds = 0)
         {
-            subtitle.text = line;
+            subtitle.text = Clean(line);
             float len = Voice(StripSpeaker(line));
             subtitleUntil = Time.unscaledTime + Mathf.Max(seconds > 0 ? seconds : 1.6f + line.Length * 0.05f, len + 0.4f);
         }
 
         AudioSource voice;
+
+        /// Phụ đề không hiện chỉ dẫn diễn xuất "(khẽ)", "(ngừng)"... Cả câu nằm trong ngoặc là lời dẫn: bỏ ngoặc, in nghiêng.
+        public static string Clean(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return s;
+            int sp = s.StartsWith("<color") ? s.IndexOf("</color>   ", StringComparison.Ordinal) : -1;
+            if (sp > 0) s = s.Substring(0, sp) + ":" + s.Substring(sp);   // "Tên: thoại"
+            var t = System.Text.RegularExpressions.Regex.Replace(s, @"(<i>)?\s*\([^)]*\)\s*(</i>)?", " ");
+            t = System.Text.RegularExpressions.Regex.Replace(t, @"\s{2,}", " ").Trim();
+            if (System.Text.RegularExpressions.Regex.Replace(t, "<[^>]*>", "").Trim().Length > 0) return t;
+            return "<i>" + s.Replace("(", "").Replace(")", "").Replace("<i>", "").Replace("</i>", "").Trim() + "</i>";
+        }
 
         /// ShoeShop gọi Say với tiền tố "<color>Tên</color>   ".
         static string StripSpeaker(string s)
@@ -189,7 +201,7 @@ namespace Rejection
         /// Một câu thoại có tên người nói; đợi người chơi bấm E/Space/click để qua.
         public IEnumerator Line(string speaker, string text)
         {
-            subtitle.text = string.IsNullOrEmpty(speaker) ? text : $"<color=#9E1A1A>{speaker}</color>   {text}";
+            subtitle.text = string.IsNullOrEmpty(speaker) ? Clean(text) : $"<color=#9E1A1A>{speaker}:</color>  {Clean(text)}";
             subtitleUntil = float.MaxValue;
             Voice(text);
             yield return new WaitForSecondsRealtime(AutoAdvance ? 0.05f : 0.3f);   // tránh cú bấm trước đó nhảy qua luôn
@@ -241,7 +253,7 @@ namespace Rejection
             float said = AutoAdvance ? 0 : Voice(options[sel]);
             if (said > 0)
             {
-                subtitle.text = options[sel];
+                subtitle.text = Clean(options[sel]);
                 subtitleUntil = float.MaxValue;
                 yield return new WaitForSecondsRealtime(0.3f);
                 for (float t = 0.3f; t < said && !AdvancePressed(); t += Time.unscaledDeltaTime) yield return null;

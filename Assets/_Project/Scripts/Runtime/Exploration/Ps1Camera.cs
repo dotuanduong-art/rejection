@@ -19,9 +19,18 @@ namespace Rejection
         Vignette vignette;
         ColorAdjustments color;
         DepthOfField dof;
+        const float BaseExposure = 0.6f;
+        static Ps1Camera current;
+
+        /// Thanh độ sáng trong menu tạm dừng gọi khi đổi giá trị.
+        public static void ApplyBrightness()
+        {
+            if (current != null && current.color != null) current.color.postExposure.value = BaseExposure + GameSettings.Brightness;
+        }
 
         void Start()
         {
+            current = this;
             cam = GetComponent<Camera>();
             int width = Mathf.RoundToInt(height * (float)Screen.width / Mathf.Max(1, Screen.height));
             rt = new RenderTexture(width, height, 24) { filterMode = FilterMode.Point, name = "PS1" };
@@ -54,7 +63,7 @@ namespace Rejection
             ca.intensity.value = 0.3f;
             var c = profile.Add<ColorAdjustments>(true);
             color = c;
-            c.saturation.value = -30; c.contrast.value = 18; c.postExposure.value = 0.4f;
+            c.saturation.value = -30; c.contrast.value = 18; c.postExposure.value = BaseExposure + GameSettings.Brightness;
             c.colorFilter.value = new Color(1f, 0.93f, 0.86f);
             var vol = gameObject.AddComponent<Volume>();
             vol.isGlobal = true;

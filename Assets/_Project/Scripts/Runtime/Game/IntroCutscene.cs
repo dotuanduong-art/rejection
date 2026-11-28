@@ -30,7 +30,6 @@ namespace Rejection
         readonly List<Transform> rails = new List<Transform>();
         readonly List<Transform> wipers = new List<Transform>();
         Transform wheel;
-        Camera mirrorCam;
         float steer;
         AudioSource engine, sfx, voice, rainLoop;
         ParticleSystem rain;
@@ -173,28 +172,6 @@ namespace Rejection
             // Hàng ghế giữa (Lộc, My) là ghế dựng thêm trong đoạn thân xe kéo dài.
             var fabric = new Color(0.2f, 0.18f, 0.17f);
             var plastic = new Color(0.11f, 0.11f, 0.12f);
-            Placeholder.Box("MirrorStem", interior, new Vector3(0, 1.1f, 1.47f), new Vector3(0.02f, 0.07f, 0.02f), plastic);
-            Placeholder.Box("Mirror", interior, new Vector3(0, 1.0f, 1.45f), new Vector3(0.36f, 0.11f, 0.03f), plastic);
-            // Gương chiếu hậu thật: camera nhìn ra sau vẽ vào texture nhỏ (đứa bé áo vá hiện trong gương lúc flash).
-            var mirrorRT = new RenderTexture(176, 52, 16) { filterMode = FilterMode.Point };
-            var mc = new GameObject("MirrorCam").AddComponent<Camera>();
-            mc.transform.SetParent(interior, false);
-            mc.transform.localPosition = new Vector3(0, 0.98f, 1.37f);
-            mc.transform.localRotation = Quaternion.Euler(6, 172, 0);
-            mc.fieldOfView = 36;
-            mc.nearClipPlane = 0.05f;
-            mc.farClipPlane = 40;
-            mc.clearFlags = CameraClearFlags.SolidColor;
-            mc.backgroundColor = RenderSettings.fogColor;
-            mc.targetTexture = mirrorRT;
-            mirrorCam = mc;
-            var glassQ = Placeholder.Shape(PrimitiveType.Quad, "MirrorGlass", interior, new Vector3(0, 1.0f, 1.433f), new Vector3(0.33f, 0.095f, 1), Color.white);
-            var gm = glassQ.GetComponent<Renderer>().material;
-            gm.SetTexture("_BaseMap", mirrorRT);
-            gm.SetTextureScale("_BaseMap", new Vector2(-1, 1));   // ảnh gương lật trái phải
-            gm.SetTextureOffset("_BaseMap", new Vector2(1, 0));
-            Glow(glassQ, 1.5f);
-            gm.SetFloat("_Unlit", 1);   // gương hiện đúng ảnh, không bị bóng tối trong xe dìm thêm
             // Gạt mưa quét đi quét lại trên kính (xoay trong mặt phẳng kính).
             var glass = Point("Windshield", interior, new Vector3(0, 0.76f, 1.7f));
             glass.localRotation = Quaternion.Euler(-30, 0, 0);
@@ -500,6 +477,28 @@ namespace Rejection
             return go.transform;
         }
 
+        /// Tay người bất tỉnh treo ngược: lắc chậm như con lắc, mỗi tay một nhịp.
+        static IEnumerator Dangle(System.Collections.Generic.List<Transform> hands)
+        {
+            var rest = hands.ConvertAll(h => h.localPosition);
+            while (hands.Count > 0 && hands[0] != null)
+            {
+                for (int i = 0; i < hands.Count; i++)
+                {
+                    float t = Time.time * (0.9f + i * 0.13f) + i * 1.7f;
+                    hands[i].localPosition = rest[i] + new Vector3(Mathf.Sin(t) * 0.03f, 0, Mathf.Sin(t * 0.7f) * 0.02f);
+                }
+                yield return null;
+            }
+        }
+
+        static Transform Mirror(Transform t, Vector3 about)
+        {
+            var p = t.localPosition;
+            t.localPosition = new Vector3(2 * about.x - p.x, p.y, p.z);
+            return t;
+        }
+
         static Transform Point(string name, Transform parent, Vector3 pos)
         {
             var t = new GameObject(name).transform;
@@ -740,6 +739,7 @@ namespace Rejection
             lookAround = false;
             // Cả nhóm vẫn trong xe: treo ngược trên ghế, tay buông về phía trần (giờ ở dưới), đầu ngoẹo, máu nhỏ xuống trần.
             var lean = new System.Random(3);
+            var dangling = new System.Collections.Generic.List<Transform>();
             foreach (var r in new[] { loc, my, thien, vy })
             {
                 if (r == null) continue;
@@ -747,9 +747,19 @@ namespace Rejection
                 r.breath = 0;
                 r.lean = 0.15f;
                 r.headTurn = new Vector2(-30, (float)lean.NextDouble() * 60 - 30);
-                r.leftTarget = Point("Limp", interior, at + new Vector3(-0.24f, 1.1f, 0.2f));
-                r.rightTarget = Point("Limp", interior, at + new Vector3(0.24f, 1.1f, 0.2f));
-                r.elbowHint = new Vector3(1, 0, 1);
+                // Không ai buông cả hai tay thẳng đều nhau: một tay rủ hẳn xuống mái (lệch, khuỷu hơi cong),
+                // tay kia vắt trên đùi hoặc mắc lại giữa chừng; cả hai đung đưa nhẹ theo xe.
+                float rnd() => (float)lean.NextDouble();
+                var hang = Point("Limp", interior, at + new Vector3(-0.3f - rnd() * 0.12f, 0.95f + rnd() * 0.12f, 0.05f + rnd() * 0.3f));
+                var other = rnd() < 0.5f
+                    ? Point("Lap", interior, at + new Vector3(0.12f + rnd() * 0.08f, 0.5f, 0.32f + rnd() * 0.1f))
+                    : Point("Limp", interior, at + new Vector3(0.28f + rnd() * 0.1f, 0.72f + rnd() * 0.15f, 0.35f + rnd() * 0.15f));
+                if (rnd() < 0.5f) (hang, other) = (Mirror(hang, at), Mirror(other, at));
+                r.leftTarget = hang;
+                r.rightTarget = other;
+                r.elbowHint = new Vector3(rnd() - 0.5f, -0.3f, 1);
+                dangling.Add(hang);
+                dangling.Add(other);
                 Placeholder.Box("Blood", interior, at + new Vector3(0, 1.17f, 0.05f), new Vector3(0.32f, 0.008f, 0.28f), new Color(0.22f, 0.02f, 0.02f));
             }
             var em = rain.emission;
@@ -765,11 +775,13 @@ namespace Rejection
             if (an != null)
             {
                 // Tay Ân buông thõng về phía mái xe (giờ là phía dưới).
-                an.leftTarget = Point("HangL", interior, new Vector3(-0.6f, 1.1f, 1.0f));
-                an.rightTarget = Point("HangR", interior, new Vector3(-0.25f, 1.1f, 1.05f));
+                an.leftTarget = Point("HangL", interior, new Vector3(-0.62f, 1.05f, 0.95f));
+                an.rightTarget = Point("HangR", interior, new Vector3(-0.3f, 0.78f, 1.2f));   // tay phải còn mắc ở vô-lăng
+                dangling.Add(an.leftTarget);
                 an.headTurn = new Vector2(10, 40);
                 an.breath = 0;
             }
+            StartCoroutine(Dangle(dangling));
             var amb = gameObject.AddComponent<AudioSource>();
             amb.clip = cast?.introRavine;
             amb.loop = true;
@@ -799,14 +811,6 @@ namespace Rejection
             yield return new WaitForSeconds(2.5f);
 
             // Ngọn đèn bão lắc lư tiến lại.
-            lantern = new GameObject("Lantern").transform;
-            lantern.SetParent(world, false);
-            var ll = lantern.gameObject.AddComponent<Light>();
-            ll.type = LightType.Point;
-            ll.range = 7;
-            ll.intensity = 3;
-            ll.color = new Color(1f, 0.62f, 0.3f);
-            Placeholder.Box("LanternBody", lantern, Vector3.zero, new Vector3(0.12f, 0.18f, 0.12f), new Color(1f, 0.75f, 0.4f));
             var window = interior.TransformPoint(new Vector3(1.6f, 0.6f, 0.9f));
             window.y = Ravine + 0.9f;
             var outward = Vector3.ProjectOnPlane(interior.TransformDirection(Vector3.right), Vector3.up).normalized;
@@ -818,6 +822,20 @@ namespace Rejection
                 duc = CharacterRig.Spawn(cast.desmond, "Duc", world, Vector3.zero, 0, 1.84f);
                 duc.lean = 0.5f;
             }
+            // Đèn nằm trong tay ông Đức (quai ở lòng bàn tay, đung đưa theo bước). Không có rig thì đèn tự trôi như cũ.
+            var held = HeldLantern.Attach(duc, world, 3, 7);
+            if (held != null) lantern = held.lamp;
+            else
+            {
+                lantern = new GameObject("Lantern").transform;
+                lantern.SetParent(world, false);
+                var ll = lantern.gameObject.AddComponent<Light>();
+                ll.type = LightType.Point;
+                ll.range = 7;
+                ll.intensity = 3;
+                ll.color = new Color(1f, 0.62f, 0.3f);
+                LampFixtures.OilLamp(lantern, new Color(1f, 0.72f, 0.4f), null);
+            }
             if (cast?.introSteps != null) sfx.PlayOneShot(cast.introSteps);
             StartCoroutine(Look(95, -5, 2f));
             Beat?.Invoke("lantern");
@@ -826,7 +844,7 @@ namespace Rejection
             for (float t = 0; t < Approach; t += Time.deltaTime)
             {
                 var p = Vector3.Lerp(from, window, Mathf.SmoothStep(0, 1, t / Approach));
-                lantern.position = p + new Vector3(0, Mathf.Sin(t * 4) * 0.08f, 0);
+                if (held == null) lantern.position = p + new Vector3(0, Mathf.Sin(t * 4) * 0.08f, 0);
                 if (duc != null)
                 {
                     var feet = p - Vector3.Cross(Vector3.up, outward) * 0.35f + outward * 0.45f;
@@ -835,6 +853,7 @@ namespace Rejection
                     // Bước chân theo đúng tốc độ đi; tới nơi thì quỳ xuống bên cửa kính.
                     duc.walkRate = Time.deltaTime > 0 ? Vector3.Distance(p, last) / Time.deltaTime * 4.5f : 0;
                     duc.kneel = t > Approach - 0.6f;
+                    if (held != null) held.raise = duc.kneel ? 1 : 0;   // quỳ xuống thì giơ đèn soi vào trong xe
                 }
                 last = p;
                 yield return null;

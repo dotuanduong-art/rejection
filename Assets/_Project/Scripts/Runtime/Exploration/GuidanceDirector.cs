@@ -7,13 +7,14 @@ namespace Rejection
     /// Ghi log [metrics] thời gian mỗi mục tiêu và số gợi ý đã bật, để playtest có số đo.
     public class GuidanceDirector : MonoBehaviour
     {
-        public AudioClip beaconClip;
+        public AudioClip beaconClip, clockClip;
 
         public struct Goal
         {
             public string id, thought;
             public string[] hints;   // [0] mơ hồ, [1] cụ thể
             public Vector3 target;
+            public bool clock;       // bậc 3 là tiếng tích tắc đồng hồ thay cho tiếng hát ru
         }
 
         /// Câu "việc đang nghĩ tới" cho nhật ký (menu tạm dừng).
@@ -32,35 +33,47 @@ namespace Rejection
         {
             if (GameManager.Instance == null || GameManager.Instance.Save == null) return null;
             if (!Has("ch1.intro_done")) return null;
+            if (!Has("ch1.heard_loc"))
+                return new Goal
+                {
+                    id = "find_friends", target = new Vector3(-8, 4.6f, 2),
+                    thought = "Mấy đứa kia đang nằm ở đâu trong cái nhà này?",
+                    hints = new[] { "Nhà to thế này... phòng ngủ chắc ở trên lầu.", "Cầu thang lớn ngoài sảnh dẫn lên tầng hai." },
+                };
+            if (!Has("ch1.cabinet_open") && !Has("ch1.shoebox"))
+                return new Goal
+                {
+                    id = "cabinet", target = new Vector3(-8.92f, 2.1f, 5.2f), clock = true,
+                    thought = "Tủ giày ngoài sảnh khóa số. \"Giờ ấy\"... là giờ nào?",
+                    hints = new[] { Chapter1Story.LockHint1, Chapter1Story.LockHint2 },
+                };
+            if (!Has("ch1.shoebox"))
+                return new Goal
+                {
+                    id = "shoebox", target = new Vector3(1.6f, 0.6f, -8.7f),
+                    thought = "Lộc bị nhốt. Nó cứ nhắc đôi giày mình mua cho nó.",
+                    hints = new[] { "Tủ mở rồi. Bên trong có gì?", "Cái hộp trong tủ giày, cạnh cửa chính." },
+                };
+            if (!Has("ch1.door_loc_open"))
+                return new Goal
+                {
+                    id = "knock", target = new Vector3(-11, 4.6f, 2.8f),
+                    thought = "Gõ ba cái là Lộc biết mình.",
+                    hints = new[] { "Lộc vẫn đang chờ sau cánh cửa ấy.", "Gõ cửa ba cái. Như hồi bé." },
+                };
             if (!Has("ch1.match1_done"))
-            {
-                if (!Has("ch1.fridge_open"))
-                    return new Goal
-                    {
-                        id = "find_food", target = new Vector3(12.3f, 1.2f, 3.2f),
-                        thought = "Đói quá. Phải tìm cái gì ăn.",
-                        hints = new[] { "Nhà to thế này... chắc phải có bếp đâu đó.", "Có mùi gì đó... từ cuối hành lang phía sau." },
-                    };
                 return new Goal
                 {
-                    id = "apple", target = new Vector3(9.6f, 0.9f, 4.9f),
-                    thought = "Quả táo trên bàn bếp. Mình đói lả rồi.",
-                    hints = new[] { "Bụng réo từng cơn.", "Chỉ là một quả táo thôi mà." },
+                    id = "meet_loc", target = new Vector3(-11.3f, 4.6f, 7.5f),
+                    thought = "Cửa phòng Lộc mở rồi.",
+                    hints = new[] { "Lộc ở ngay trong đó.", "Vào đi. Nó đang đợi." },
                 };
-            }
-            if (Has("ch1.woke") && !Has("ch1.saw_shoes"))
+            if (Has("ch1.woke") && !Has("ch1.frag1"))
                 return new Goal
                 {
-                    id = "bang", target = new Vector3(-11, 4.6f, 2.5f),
-                    thought = "Tiếng RẦM trên tầng hai. Có ai đó... hay cái gì đó.",
-                    hints = new[] { "Tiếng đó... ở trên lầu.", "Phía cuối... có cánh cửa đang hé." },
-                };
-            if (Has("ch1.saw_shoes") && !Has("ch1.took_pill"))
-                return new Goal
-                {
-                    id = "pill", target = new Vector3(-8.4f, 0.8f, 5.6f),
-                    thought = "Ông ta đứng ngoài cửa, chờ mình uống thuốc.",
-                    hints = new[] { "Ông ta vẫn đứng đó.", "...Mình mệt quá rồi." },
+                    id = "pillow", target = new Vector3(-8.2f, 0.5f, 7.9f),
+                    thought = "Lộc đi đâu mất rồi. Mình mệt quá, muốn nằm xuống một lát.",
+                    hints = new[] { "Cái giường sắt dưới phòng khám.", "Cái gối trên giường... cộm cộm, có gì bên trong." },
                 };
             return null;
         }
@@ -84,12 +97,12 @@ namespace Rejection
             since += Time.deltaTime;
             if (tier >= Tiers.Length || since < Tiers[tier]) return;
             if (tier < 2) GameUI.I.Say($"<i>{g.Value.hints[tier]}</i>", 4);
-            else if (beaconClip != null)
+            else if ((g.Value.clock ? clockClip : beaconClip) != null)
             {
                 beacon = new GameObject("GuideBeacon").AddComponent<AudioSource>();
                 beacon.transform.SetParent(transform, false);
                 beacon.transform.position = g.Value.target;
-                beacon.clip = beaconClip;
+                beacon.clip = g.Value.clock ? clockClip : beaconClip;
                 beacon.loop = true;
                 beacon.spatialBlend = 1;
                 beacon.minDistance = 1.5f;

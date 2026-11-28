@@ -19,7 +19,10 @@ namespace Rejection.EditorTools
             for (int i = 0; i < b.cards.Count; i++) b.cards[i] = Save(b.cards[i], $"{Root}/Cards");
             b.database.cards.Clear();
             b.database.cards.AddRange(b.cards);
-            Save(b.database, Root);
+            // Database đã có thì không ghi đè, chỉ bổ sung lá mới thêm vào Chapter1Content.
+            var db = Save(b.database, Root);
+            foreach (var c in b.cards) if (!db.cards.Contains(c)) db.cards.Add(c);
+            EditorUtility.SetDirty(db);
             Save(b.rules, $"{Root}/Rules");
             b.lok.tutorial = Save(b.tutorial, $"{Root}/Opponents");
             b.chapter.opponent = Save(b.lok, $"{Root}/Opponents");

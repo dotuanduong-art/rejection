@@ -197,6 +197,8 @@ namespace Rejection
                 }
                 sb.Append("\n");
             }
+            if (Save.HasFlag("ch1.won_hand")) sb.AppendLine("<color=#9E1A1A>Bàn tay</color>   Lộc buông tay mình ra. Tay vẫn còn ấm.");
+            else if (Save.HasFlag("ch1.lost_hand")) sb.AppendLine("<color=#9E1A1A>Bàn tay</color>   Lộc giữ lại bàn tay mình. Sợi chỉ thắt chặt, lạnh ngắt.");
             if (Save.fragments.Count > 0) sb.Append($"<color=#9E1A1A>Mảnh áo vá</color>   {Save.fragments.Count} / 7\n");
             return sb.ToString();
         }

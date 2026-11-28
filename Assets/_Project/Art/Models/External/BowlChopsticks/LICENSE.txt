@@ -1,0 +1,2 @@
+Bowl_Quaternius.glb: "Bowl" by Quaternius, https://poly.pizza/m/cXIpPoXb1U - CC0 1.0 (public domain dedication)
+Chopsticks_Quaternius.glb: "Chopsticks" by Quaternius, https://poly.pizza/m/UOhOqQvF9y - CC0 1.0 (public domain dedication)

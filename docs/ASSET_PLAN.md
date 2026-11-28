@@ -205,3 +205,63 @@ Mỗi chương cũng cần: 1 skin mặt sau bài nhiễm của người bạn �
 5. Texture, nhạc, ambience làm song song với M3 (dinh thự) và M4 (thoại, cutscene).
 
 Mọi file gốc tạo bằng ElevenLabs lưu bản lớn ở `docs/art/source/` (không vào build). Bản đã hạ PS1 nằm trong `Assets/_Project/Art/`.
+
+## 6. Model CC0 chương 1
+
+Tải ngày 2026-11-28, chỉ nhận **CC0 1.0** (đã kiểm license trên trang từng model trước khi tải). Mỗi món nằm trong `Assets/_Project/Art/Models/External/<Món>/`, kèm `LICENSE.txt` (Poly Pizza) hoặc `LICENSE-kenney-*.txt`. Model Kenney graveyard dùng chung `Textures/colormap.png` trong thư mục của món.
+
+**Lưu ý import:** file `.glb` import qua package glTFast (`com.unity.cloud.gltfast` 6.21.0, đã cài). FBX của Kenney import thẳng.
+
+| Món (ưu tiên) | Thư mục | File | Nguồn | Tác giả | License | Tris |
+|---|---|---|---|---|---|---|
+| 1. Đèn dầu cầm tay | OilLantern | lantern-candle.fbx | https://kenney.nl/assets/graveyard-kit | Kenney | CC0 1.0 | 224 |
+| 1. Đèn dầu cầm tay | OilLantern | lantern-glass.fbx | https://kenney.nl/assets/graveyard-kit | Kenney | CC0 1.0 | 186 |
+| 1. Đèn dầu cầm tay | OilLantern | Lantern_Kay_Lousberg.glb | https://poly.pizza/m/CtHBJ1ufeW | Kay Lousberg | CC0 1.0 | 264 |
+| 1. Đèn dầu cầm tay | OilLantern | Lantern_JMHDE.glb | https://poly.pizza/m/ilX8qIYEfL | JMHDE | CC0 1.0 | 400 |
+| 2. Đèn tường | Sconce | lampWall.fbx | https://kenney.nl/assets/furniture-kit | Kenney | CC0 1.0 | ? |
+| 2. Đèn trần thả | CeilingLight | lampSquareCeiling.fbx | https://kenney.nl/assets/furniture-kit | Kenney | CC0 1.0 | ? |
+| 2. Đèn trần thả | CeilingLight | Light_Ceiling_Single_Quaternius.glb | https://poly.pizza/m/JT44JUXU2d | Quaternius | CC0 1.0 | 232 |
+| 2. Đèn chùm | Chandelier | Light_Chandelier_Quaternius.glb | https://poly.pizza/m/q3k8I8YYX9 | Quaternius | CC0 1.0 | 972 |
+| 2. Đèn chùm | Chandelier | Chandelier_CreativeTrio.glb | https://poly.pizza/m/RPLTkXHOOM | CreativeTrio | CC0 1.0 | 1204 |
+| 2. Nến | Candle | candle.fbx, candle-multiple.fbx | https://kenney.nl/assets/graveyard-kit | Kenney | CC0 1.0 | 54 / 162 |
+| 2. Nến | Candle | Candle_Melted_Kay_Lousberg.glb | https://poly.pizza/m/tFTUlbLC3Q | Kay Lousberg | CC0 1.0 | 66 |
+| 2. Nến (chân nến) | Candle | Candlestick_CreativeTrio.glb | https://poly.pizza/m/tknOVwxT8B | CreativeTrio | CC0 1.0 | 405 |
+| 3. Đèn pin | Flashlight | Torch_Quaternius.glb | https://poly.pizza/m/WGsvr4KOZd | Quaternius | CC0 1.0 | 610 |
+| 3. Pin | Battery | Battery_Quaternius.glb | https://poly.pizza/m/MYa3uWdwPU | Quaternius | CC0 1.0 | 132 |
+| 4. Đồng hồ | Clock | Grandfathers_Clock_CreativeTrio.glb (đồng hồ quả lắc đứng) | https://poly.pizza/m/09YKIkFZnA | CreativeTrio | CC0 1.0 | 547 |
+| 4. Đồng hồ | Clock | Alarm_Clock_CreativeTrio.glb (để bàn) | https://poly.pizza/m/y5f363OS9C | CreativeTrio | CC0 1.0 | 458 |
+| 4. Đồng hồ treo tường | — | — | không có bản CC0 | — | — | dựng bằng khối |
+| 5. Hộp giày | ShoeBox | cardboardBoxClosed.fbx, cardboardBoxOpen.fbx | https://kenney.nl/assets/furniture-kit | Kenney | CC0 1.0 | ? |
+| 5. Tủ giày có cửa | ShoeCabinet | bookcaseClosedDoors.fbx, cabinetTelevisionDoors.fbx | https://kenney.nl/assets/furniture-kit | Kenney | CC0 1.0 | ? |
+| 5. Tủ giày có cửa | ShoeCabinet | Closet_Quaternius.glb | https://poly.pizza/m/BHEVb1DIuH | Quaternius | CC0 1.0 | 2988 |
+| 5. Ổ khóa | Padlock | Padlock_Quaternius.glb (khóa thường, không có vòng số) | https://poly.pizza/m/2ZSHgKVr3F | Quaternius | CC0 1.0 | 584 |
+| 5. Ổ khóa số 3 vòng | — | — | không có bản CC0 | — | — | dựng bằng khối (gắn 3 vòng số vào Padlock) |
+| 6. Gối | Pillow | pillow.fbx, pillowLong.fbx | https://kenney.nl/assets/furniture-kit | Kenney | CC0 1.0 | ? |
+| 6. Hũ sành | Jar | urn-round.fbx, urn-square.fbx | https://kenney.nl/assets/graveyard-kit | Kenney | CC0 1.0 | 230 / 218 |
+| 6. Hũ sành | Jar | Jar_CreativeTrio.glb | https://poly.pizza/m/XGe3q5zQ5s | CreativeTrio | CC0 1.0 | 308 |
+| 6. Hũ sành | Jar | Jars_Kay_Lousberg.glb | https://poly.pizza/m/ubNPKDn2yH | Kay Lousberg | CC0 1.0 | 356 |
+| 6. Bát | BowlChopsticks | detail-bowl.fbx | https://kenney.nl/assets/graveyard-kit | Kenney | CC0 1.0 | 176 |
+| 6. Bát | BowlChopsticks | Bowl_Quaternius.glb | https://poly.pizza/m/cXIpPoXb1U | Quaternius | CC0 1.0 | 432 |
+| 6. Đũa | BowlChopsticks | Chopsticks_Quaternius.glb | https://poly.pizza/m/UOhOqQvF9y | Quaternius | CC0 1.0 | 440 |
+| 7. Giường gỗ | Bed | bedDouble.fbx, bedSingle.fbx | https://kenney.nl/assets/furniture-kit | Kenney | CC0 1.0 | ? |
+| 7. Giường gỗ | Bed | Bed_Double_Quaternius.glb | https://poly.pizza/m/BuRay4fVFr | Quaternius | CC0 1.0 | 4712 |
+| 7. Giường gỗ | Bed | Bed_CreativeTrio.glb | https://poly.pizza/m/rXo5Rkl5LC | CreativeTrio | CC0 1.0 | 726 |
+| 7. Tủ đầu giường | Nightstand | cabinetBedDrawerTable.fbx, cabinetBedDrawer.fbx | https://kenney.nl/assets/furniture-kit | Kenney | CC0 1.0 | ? |
+| 7. Tủ đầu giường | Nightstand | Night_Stand_Quaternius.glb | https://poly.pizza/m/08S1j15Jcx | Quaternius | CC0 1.0 | 96 |
+| 7. Khung ảnh | PictureFrame | Painting_CreativeTrio.glb (thay texture bằng ảnh gia đình) | https://poly.pizza/m/Pi6oReAizt | CreativeTrio | CC0 1.0 | 164 |
+| 7. Đôi giày | Shoes | Boots_Isa_Lousberg.glb, Slippers_Isa_Lousberg.glb | https://poly.pizza/m/7XCvej7wZU , https://poly.pizza/m/XV1WqNYen3 | Isa Lousberg | CC0 1.0 | 644 / 360 |
+| 7. Thánh giá | Crucifix | cross-wood.fbx, cross.fbx (mộ, thu nhỏ để treo tường) | https://kenney.nl/assets/graveyard-kit | Kenney | CC0 1.0 | 126 / 158 |
+| 7. Rèm | Curtain | Curtains_Double_Quaternius.glb | https://poly.pizza/m/kkeII96j9N | Quaternius | CC0 1.0 | 192 |
+| 7. Kính vỡ | — | — | không có bản CC0 | — | — | dựng bằng khối (quad + decal) |
+
+Tris "?" = gói Furniture Kit không kèm GLB để đếm; đều là model vài trăm tris.
+
+### Đã đưa vào game (28/11)
+- **Dùng FBX** (import thẳng):
+  - đèn tường `lampWall`, đèn trần `lampSquareCeiling`, nến `candle`;
+  - bát `detail-bowl` trên bàn thờ, thánh giá `cross-wood` (treo ngược);
+  - gối `pillow` (phòng khám), hộp giày `cardboardBoxClosed`;
+  - giường `bedSingle` và tủ đầu giường `cabinetBedDrawerTable` (phòng Lộc).
+  - Đồ Graveyard Kit dùng atlas `colormap.png`.
+- **Đã dùng `.glb`** (qua glTFast): Torch_Quaternius (đèn pin trên bàn), Battery_Quaternius (mọi viên pin), Light_Chandelier_Quaternius (sảnh), Grandfathers_Clock_CreativeTrio (phòng khách, nguồn tiếng tích tắc), Curtains_Double_Quaternius (cửa sổ phòng khách), Boots_Isa_Lousberg (giày Lộc), Jar_CreativeTrio (tiểu sành luật 2). Các file `.glb` còn lại chưa dùng.
+- **Vẫn dựng bằng khối:** tủ giày có khóa 3 vòng số (cần cánh cửa và ổ khóa tương tác), đèn dầu cầm tay (dựng bằng khối có quai để gắn vào tay ông Đức), tiểu sành.

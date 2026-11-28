@@ -32,6 +32,8 @@ namespace Rejection.Core
             Add(CardData.Create("med_stethoscope", CardType.Medicine, 0, 0, EffectType.PeekOpponentHand, 1, name: "Ống nghe"), 1, deck);
             Add(CardData.Create("mem_lok_punch", CardType.Memory, 2, 2, memoryOf: FriendId.Loc, ownerPower: 4, name: "Ký ức: Cú đấm sân trường"), 1, deck);
             Add(CardData.Create("mem_lok_shoes", CardType.Memory, 1, 1, memoryOf: FriendId.Loc, ownerPower: 2, name: "Ký ức: Đôi giày"), 1, deck);
+            // Chỉ nhặt được khi thắng trận 1 (nằm trên giường Lộc), không có trong bộ bài khởi đầu.
+            b.cards.Add(CardData.Create("mem_lok_hand", CardType.Memory, 1, 2, memoryOf: FriendId.Loc, ownerPower: 3, name: "Ký ức: Bàn tay Lộc"));
             Add(CardData.Create("pain_torn", CardType.Pain, 0, 0, EffectType.SacrificeForPower, 2, name: "Vết khâu rách"), 2, deck);
 
             b.database = ScriptableObject.CreateInstance<CardDatabase>();

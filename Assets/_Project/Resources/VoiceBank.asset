@@ -48,7 +48,7 @@ MonoBehaviour:
   - "M\xECnh \u0111\u1EE9ng ch\u1ED7 n\xE0o, m\u1EAFt n\xF3 c\u0169ng nh\xECn theo."
   - "B\xE0n b\u1EA3y gh\u1EBF. B\u1ECDn m\xECnh \u0111i c\xF3 s\xE1u ng\u01B0\u1EDDi."
   - "Gh\u1EBF \u0111\u1EA7u b\xE0n b\u1ECB k\xE9o l\u1EC7ch ra, nh\u01B0 v\u1EEBa c\xF3 ai \u0111\u1EE9ng d\u1EADy."
-  - "\u1EA2nh gia \u0111\xECnh. \xD4ng \u0110\u1EE9c, m\u1ED9t ng\u01B0\u1EDDi \u0111\xE0n b\xE0, m\u1ED9t th\u1EB1ng b\xE9."
+  - "\u1EA2nh gia \u0111\xECnh. \xD4ng \u0110\u1EE9c, m\u1ED9t ng\u01B0\u1EDDi \u0111\xE0n b\xE0, m\u1ED9t b\xE9 g\xE1i."
   - "M\u1EB7t ng\u01B0\u1EDDi \u0111\xE0n b\xE0 b\u1ECB c\u1EA1o n\xE1t, c\u1EA1o s\xE2u t\u1EDBi l\u1EDBp gi\u1EA5y."
   - "\xD4 c\u1EEDa n\xE0y b\u1ECB x\xE2y b\xEDt b\u1EB1ng g\u1EA1ch."
   - "V\u1EEFa c\xF2n m\u1EDBi. Ai \u0111\xF3 v\u1EEBa tr\xE1t g\u1EA7n \u0111\xE2y th\xF4i."
@@ -98,6 +98,77 @@ MonoBehaviour:
   - "C\u1EA3m \u01A1n. (ng\u1EEBng) M\xE0y t\u1ED1t v\u1EDBi tao qu\xE1. T\u1EEB b\xE9 \u0111\u1EBFn gi\u1EDD."
   - "\u0102n c\u1EE7a ng\u01B0\u1EDDi \xE2m r\u1ED3i nh\xE9."
   - "\xC1o c\u1EE7a con, c\u1EA3 l\xE0ng che ch\u1EDF..."
+  - "Vi\u1EBFt c\xE1i g\xEC th\u1EBF n\xE0y... nh\xE0 n\xE0y c\xF3 ma \xE0?"
+  - "\u0110\u1ED3ng h\u1ED3 d\u1EEBng \u1EDF ch\xEDn gi\u1EDD m\u01B0\u1EDDi b\u1EA3y."
+  - "Kim gi\xE2y kh\xF4ng nh\xFAc nh\xEDch. Nh\u01B0 ai \u0111\xF3 gi\u1EEF n\xF3 l\u1EA1i."
+  - "C\u1EA3 \u0111\xEAm kh\xF4ng ai quay l\u1EA1i. M\u1EA5y \u0111\u1EE9a kia... \u0111ang n\u1EB1m \u1EDF \u0111\xE2u trong c\xE1i nh\xE0 n\xE0y?"
+  - "Ai \u0111\u1EA5y? Ai g\u1ECDi t\xF4i?"
+  - "...Ch\u1EAFc m\xECnh nghe nh\u1EA7m."
+  - "H\xE0nh lang n\xE0y... d\xE0i th\u1EBF n\xE0y t\u1EEB bao gi\u1EDD?"
+  - "Ti\u1EBFng g\xF5. Ba ti\u1EBFng. \u1EDE \u0111\xE2u \u0111\xF3 ph\xEDa tr\u01B0\u1EDBc."
+  - "H\u1EBFt r\u1ED3i. M\u1ECDi th\u1EE9 l\u1EA1i nh\u01B0 c\u0169."
+  - "Trong g\u01B0\u01A1ng, sau l\u01B0ng m\xECnh... c\xF3 m\u1ED9t c\xE1i ti\u1EC3u s\xE0nh."
+  - "Ph\xF2ng kh\xE1m...? M\xECnh v\u1EEBa \u1EDF tr\xEAn l\u1EA7u c\u01A1 m\xE0."
+  - "Ai \u0111ang h\xE1t... tr\xEAn g\xE1c x\xE9p?"
+  - "C\xE1i g\xEC v\u1EEBa r\u1ED3i... kh\xF4ng ph\u1EA3i k\xFD \u1EE9c c\u1EE7a m\xECnh."
+  - "L\u1ED9c?! M\xE0y \u1EDF trong \u0111\xF3 \xE0?"
+  - "\xD4ng b\xE1c s\u0129 b\u1EA3o m\u1ECDi ng\u01B0\u1EDDi \u0111ang ngh\u1EC9 \u1EDF ph\xF2ng kh\xE1c..."
+  - "K\u1EB9t c\u1EE9ng. L\u1ED9c \u01A1i, m\xE0y c\xF2n \u0111\u1EA5y kh\xF4ng?"
+  - "H\u1ED9p gi\xE0y... \u0111\xF4i m\xECnh mua cho L\u1ED9c. Sao l\u1EA1i n\u1EB1m \u1EDF \u0111\xE2y?"
+  - "Tr\xEAn n\u1EAFp h\u1ED9p c\xF3 ba v\u1EA1ch, kh\u1EAFc b\u1EB1ng m\xF3ng tay."
+  - "L\u1ED9c. Tao \u0111\xE2y."
+  - "L\u1ED9c! M\xE0y c\xF2n s\u1ED1ng... Tao c\u1EE9 t\u01B0\u1EDFng..."
+  - "Gi\xE0y c\u1EE7a m\xE0y n\xE0y. \u0110i v\xE0o r\u1ED3i ra kh\u1ECFi \u0111\xE2y."
+  - "Kh\xF4ng sao. C\xF3 tao \u0111\xE2y r\u1ED3i."
+  - "M\xE0y l\u1EA1nh th\u1EBF... M\xE0y b\u1ECB l\xE0m sao?"
+  - "M\xECnh ng\u1EE7 thi\u1EBFp \u0111i \u1EDF \u0111\xE2y \xE0... L\u1ED9c?"
+  - "S\u1EE3i ch\u1EC9 \u0111\u1ECF qu\u1EA5n quanh c\u1ED5 tay. Th\u1EAFt n\xFAt t\u1EEB l\xFAc n\xE0o?"
+  - "\u0110\xF4i gi\xE0y \u0111\u1EC3 l\u1EA1i ngay ng\u1EAFn. L\u1ED9c \u0111i \u0111\xE2u r\u1ED3i?"
+  - "M\u1EA3nh v\u1EA3i \xE1o, r\xE1ch to\u1EA1c. \xC1o L\u1ED9c m\u1EB7c h\xF4m \u0111i n\xFAi."
+  - "M\xE9p r\xE1ch c\xF2n \u01B0\u1EDBt. M\xF9i m\u01B0a."
+  - "Ch\u1ED7 n\xE0y t\u1EEBng treo m\u1ED9t b\u1EE9c tranh. V\u1EC7t b\u1EA1c m\xE0u c\xF2n in h\xECnh s\xF3ng bi\u1EC3n."
+  - "L\u1ED9c hay b\u1EA3o l\u1EDBn l\xEAn s\u1EBD ra bi\u1EC3n \u1EDF."
+  - "\u1EA2nh ch\u1EE5p h\u1ED3i b\xE9. C\u1EA3 b\u1ECDn s\xE1u \u0111\u1EE9a... kh\xF4ng, b\u1EA3y."
+  - "\u0110\u1EE9a th\u1EE9 b\u1EA3y m\u1EDD h\u1EBFt m\u1EB7t. M\u1ED9t \u0111\u1EE9a con g\xE1i. Ai \u0111\xE2y?"
+  - "M\u1ED9t m\u1EA3nh kh\u0103n len c\u0169, m\xE9p c\xF2n v\u1EBFt ch\u1EC9. Kh\u0103n c\u1EE7a m\xECnh... h\u1ED3i b\xE9 m\xECnh qu\xE0ng n\xF3 su\u1ED1t."
+  - "Sao n\xF3 l\u1EA1i n\u1EB1m trong g\u1ED1i nh\xE0 n\xE0y?"
+  - "T\u1EE7 l\u1EA1nh tr\u1ED1ng tr\u01A1n. Ch\u1EC9 c\xF3 m\u1ED9t chai n\u01B0\u1EDBc."
+  - "M\xF9i g\xEC l\u1EA1 th\u1EBF... nh\u01B0 th\u1ECBt \u0111\u1EC3 l\xE2u."
+  - "C\xE1c c\u1EADu \u1EA5y \u0111ang ngh\u1EC9 \u1EDF m\u1EA5y ph\xF2ng kh\xE1c. \u0110\u1EEBng lo."
+  - "G\xE3y, r\xE1ch, d\u1EADp \u0111\u1EE7 c\u1EA3. N\u1EB1m y\xEAn v\xE0i h\xF4m l\xE0 \u0111\u1EE1."
+  - "B\xE3o ch\u01B0a tan, \u0111\u01B0\u1EDDng xu\u1ED1ng n\xFAi b\u1ECB l\u1EA5p. C\u1EADu c\u1EE9 n\u1EB1m ngh\u1EC9 \u0111i."
+  - "Nh\xE2n! Nh\xE2n \u01A1i! M\xE0y \u0111\u1EA5y \xE0?"
+  - "Tao t\u1EC9nh d\u1EADy \u0111\xE3 \u1EDF \u0111\xE2y r\u1ED3i. C\u1EEDa kh\xF4ng m\u1EDF \u0111\u01B0\u1EE3c. T\u1ED1i l\u1EAFm."
+  - "Tao ch\u1EC9 nh\u1EDB \u0111\xF4i gi\xE0y m\xE0y mua cho tao. Tao \u0111i n\xF3 l\xEAn n\xFAi m\xE0. Gi\u1EDD ch\xE2n tr\u1EA7n, l\u1EA1nh l\u1EAFm."
+  - "Tao v\u1EABn \u0111\xE2y. \u0110\u1EEBng b\u1ECF tao l\u1EA1i nh\xE9."
+  - "\u0110\u1EE9a n\xE0o? Mai tao x\u1EED n\xF3."
+  - "Sau n\xE0y c\xF3 chuy\u1EC7n g\xEC, c\u1EE9 g\u1ECDi tao."
+  - "G\xF5 c\u1EEDa ba c\xE1i. Ba c\xE1i l\xE0 tao bi\u1EBFt m\xE0y."
+  - "T\u01B0\u1EDFng g\xEC? Tao v\u1EABn \u0111\xE2y m\xE0."
+  - "Tao nh\u1EDB tao \u0111ang l\xE1i. M\u01B0a to l\u1EAFm. C\xF3 c\xE1i g\xEC lao ra gi\u1EEFa \u0111\u01B0\u1EDDng, tao \u0111\u1EA1p phanh..."
+  - "R\u1ED3i kh\xF4ng nh\u1EDB g\xEC n\u1EEFa."
+  - "L\u1EA1nh l\u1EAFm, Nh\xE2n \u1EA1. Ng\u1ED3i v\u1EDBi tao m\u1ED9t l\xFAc \u0111i."
+  - "Nh\xE2n \u01A1i..."
+  - "Ng\u1EE7 \u0111i con. \xC1o c\u1EE7a con, m\u1EB9 kh\xE2u xong r\u1ED3i."
+  - "\u0110\xE8n pin... v\u1EABn c\xF2n s\xE1ng."
+  - "V\u1EEBa n\xE3y... c\xF3 ng\u01B0\u1EDDi \u0111\u1EE9ng \u1EDF \u0111\xF3."
+  - "C\xF3 ai \u0111i sau m\xECnh \xE0?"
+  - "D\u1EA5u ch\xE2n tr\u1EA7n... c\xF2n \u01B0\u1EDBt."
+  - "T\xF4i l\xE0 b\xE1c s\u0129. B\u1EC7nh nh\xE2n kh\xF4ng ra kh\u1ECFi ph\xF2ng sau khi t\u1EAFt \u0111\xE8n."
+  - "...Ai \u0111\u1EA5y?"
+  - "\xD4ng ta... \u0111\u01B0a m\xECnh v\u1EC1 t\u1EADn gi\u01B0\u1EDDng \xE0?"
+  - "Tr\xEAn t\u1EE7 c\xF3 vi\xEAn pin. Ai \u0111\u1EC3 \u0111\xE2y v\u1EADy?"
+  - "Ti\u1EBFng gi\xE0y... \xF4ng ta c\xF2n \u1EDF ngo\xE0i h\xE0nh lang."
+  - "Su\u1EF5t... c\xF3 ng\u01B0\u1EDDi \u0111ang t\u1EDBi."
+  - "C\xE1i kh\xF3a ba s\u1ED1. B\xEAn d\u01B0\u1EDBi kh\u1EAFc hai ch\u1EEF: \"Gi\u1EDD \u1EA5y\"."
+  - "Gi\u1EDD \u1EA5y... gi\u1EDD n\xE0o?"
+  - "Gi\u1EDD \u1EA5y... c\xE1i \u0111\xEAm \u0111\xF3 l\xE0 m\u1EA5y gi\u1EDD nh\u1EC9."
+  - "H\xECnh nh\u01B0 c\xF3 c\xE1i \u0111\u1ED3ng h\u1ED3 n\xE0o \u0111\u1EE9ng im..."
+  - "Tay m\xECnh... v\u1EABn c\xF2n \u1EA5m."
+  - "Tay m\xECnh l\u1EA1nh ng\u1EAFt... nh\u01B0 kh\xF4ng c\xF2n l\xE0 tay m\xECnh."
+  - "\u0110\u1EE9ng d\u1EADy. C\xF3 tao k\xE9o."
+  - "B\xF3ng \u0111\xE8n n\u1ED5 tung. M\u1EA3nh k\xEDnh v\u0103ng t\u1EDBi t\u1EADn m\u1EB7t b\xE0n."
+  - "Kh\xF4ng ai qu\xE9t d\u1ECDn. Nh\u01B0 th\u1EC3 ch\u1EB3ng ai c\xF2n ng\u1ED3i \u0103n \u1EDF \u0111\xE2y n\u1EEFa."
   clips:
   - {fileID: 8300000, guid: 7ea9cab38b8e5bd469d26469e4bf86e7, type: 3}
   - {fileID: 8300000, guid: e584adab2057f3c47aeae6662f682e59, type: 3}
@@ -184,3 +255,74 @@ MonoBehaviour:
   - {fileID: 8300000, guid: f396c9f8f1a43204b8bc51afc93471a0, type: 3}
   - {fileID: 8300000, guid: 208af9e528a22f54c9d1dd5d40d3e336, type: 3}
   - {fileID: 8300000, guid: 8004a7ff4c8b1dd4cbe2567049a637aa, type: 3}
+  - {fileID: 8300000, guid: 509d58d1605303d44a83deef1091547d, type: 3}
+  - {fileID: 8300000, guid: 4780b252d6d66b34f83434f2a1e35d77, type: 3}
+  - {fileID: 8300000, guid: f8ea5bab16eab1b40afa80c29e3aa9a6, type: 3}
+  - {fileID: 8300000, guid: 640df192c0870274fa95664ccd64df42, type: 3}
+  - {fileID: 8300000, guid: 016582162e79a404aa42f6bb48194d9f, type: 3}
+  - {fileID: 8300000, guid: 4309c7b5496dbeb42b47d61fcbbc0914, type: 3}
+  - {fileID: 8300000, guid: ae23da5e9bd0fdb4798a88ebda3311e6, type: 3}
+  - {fileID: 8300000, guid: 650b0245d36273e4982af0ccf8ba2df5, type: 3}
+  - {fileID: 8300000, guid: bb7f61cb082b74842bec215cb6de1ec4, type: 3}
+  - {fileID: 8300000, guid: 30725011b296c1247add897dc8e45b80, type: 3}
+  - {fileID: 8300000, guid: 45125364adceae84dbb1ed4e6436b320, type: 3}
+  - {fileID: 8300000, guid: b4929e3ce0e39994abd1933d0bc098b0, type: 3}
+  - {fileID: 8300000, guid: 9bcc775f030c4db41bba618d08756855, type: 3}
+  - {fileID: 8300000, guid: c28a871056ae3cf4d9d6bdf3b773a9cc, type: 3}
+  - {fileID: 8300000, guid: ec84c33d461f5f54cb859b840a5621dc, type: 3}
+  - {fileID: 8300000, guid: 7f1e64331b9f4794f84927d51b103098, type: 3}
+  - {fileID: 8300000, guid: 8651d19474166054aa292a1fe1567617, type: 3}
+  - {fileID: 8300000, guid: d5b3e0853ad2e914fb191361210d37e9, type: 3}
+  - {fileID: 8300000, guid: 18dc634f19d203947b2306de1d475267, type: 3}
+  - {fileID: 8300000, guid: 75effbfd7b8113843bec5807b92eabe8, type: 3}
+  - {fileID: 8300000, guid: 28f1797bff672f447bd0d4f3f1778768, type: 3}
+  - {fileID: 8300000, guid: 7d5c0b9a7eb6fb94587c4ebd2fa9491e, type: 3}
+  - {fileID: 8300000, guid: 6c4ed6f04a4a68c448c717b201df612d, type: 3}
+  - {fileID: 8300000, guid: 640490248fdc4ca478e73446e1bc5bba, type: 3}
+  - {fileID: 8300000, guid: 261dd1b034746214b86bb9d021063404, type: 3}
+  - {fileID: 8300000, guid: 16d8c69c1ce30de4297d9f1212d47c49, type: 3}
+  - {fileID: 8300000, guid: eab5f12b164fa5d498d5ff2255be8993, type: 3}
+  - {fileID: 8300000, guid: 8fdf936137d9aad4a815c82dbc5a54f3, type: 3}
+  - {fileID: 8300000, guid: e2885da6966b6fd4ba23de1a00785ed3, type: 3}
+  - {fileID: 8300000, guid: 0ed86f0759153b847ac2eb1bb580d8f0, type: 3}
+  - {fileID: 8300000, guid: b5bff0ddb48971e4e8d672d28ae5b367, type: 3}
+  - {fileID: 8300000, guid: 521895d3532652248b92a0b8713058d6, type: 3}
+  - {fileID: 8300000, guid: 5a22f6795d0ab7347b9cedd89e2f3fb0, type: 3}
+  - {fileID: 8300000, guid: 6ac615fb53f48674da985496d7ddfb88, type: 3}
+  - {fileID: 8300000, guid: 16db3ac22e93fee46b0870364aa4fefe, type: 3}
+  - {fileID: 8300000, guid: 4dbbe14e41e9f144d895d7d6cb508dd9, type: 3}
+  - {fileID: 8300000, guid: 76f97a6f281c47748bcfb996b83e6d63, type: 3}
+  - {fileID: 8300000, guid: 1470f2bca53402f4daabfb138d07ff40, type: 3}
+  - {fileID: 8300000, guid: 1053875c25a90474c8142a01a8656268, type: 3}
+  - {fileID: 8300000, guid: 93a0a6f6ddd3604449540b493f7ff3f6, type: 3}
+  - {fileID: 8300000, guid: d789a4d8b8036da409ca8271f3d0c04e, type: 3}
+  - {fileID: 8300000, guid: c00990573f35cf743877826afcbd9c9a, type: 3}
+  - {fileID: 8300000, guid: 69fa583f0891efa48987315aff0581fd, type: 3}
+  - {fileID: 8300000, guid: 3b0a62d4280ba30409bea4760a4f2d3f, type: 3}
+  - {fileID: 8300000, guid: 3001c4aef774d734ba87597a55f6e376, type: 3}
+  - {fileID: 8300000, guid: b6d9a06be1abc2b45af44d923935de8e, type: 3}
+  - {fileID: 8300000, guid: 7d926fd56f1841c45b03e92613f2f77e, type: 3}
+  - {fileID: 8300000, guid: 5e371ce4621418e4382affec813a9770, type: 3}
+  - {fileID: 8300000, guid: b6b96e0ad13d5944aa7314ee62e01a80, type: 3}
+  - {fileID: 8300000, guid: 6fbd5e4ac1ba29b4fbf6c44e02b31fcd, type: 3}
+  - {fileID: 8300000, guid: 6c4ad830f5c86434094c890a11beb221, type: 3}
+  - {fileID: 8300000, guid: 86ba10404678ff34180b53273c88805a, type: 3}
+  - {fileID: 8300000, guid: 7f8722178292d8547b14c4e473c16326, type: 3}
+  - {fileID: 8300000, guid: de8dfcba6852553468f2988a85c7671e, type: 3}
+  - {fileID: 8300000, guid: b577ebd4078199f479dae54f75422d92, type: 3}
+  - {fileID: 8300000, guid: 94dd48beb492a8b41ac18ce14c899589, type: 3}
+  - {fileID: 8300000, guid: 58854a35cdee5d647909b129e4135452, type: 3}
+  - {fileID: 8300000, guid: d53814156789bd84195532c872812612, type: 3}
+  - {fileID: 8300000, guid: 1ae8e7038a475164a8ac7c3e2e788df4, type: 3}
+  - {fileID: 8300000, guid: c5c42ba1b5a21204689aebee2ae5e250, type: 3}
+  - {fileID: 8300000, guid: 5aefa44d35e763b458a3642c896c10a8, type: 3}
+  - {fileID: 8300000, guid: 5982734d04e592342aef624d7f145473, type: 3}
+  - {fileID: 8300000, guid: 133b02971d1d39a42bd9f6eb989eb4f6, type: 3}
+  - {fileID: 8300000, guid: 66d184195516170468b04c972971629b, type: 3}
+  - {fileID: 8300000, guid: 0c5600ada7e7166468362e051171d9eb, type: 3}
+  - {fileID: 8300000, guid: 9e72459126dc10b4ea28218bc65ccff7, type: 3}
+  - {fileID: 8300000, guid: e6fa0f3d6841a82439b58dc9a6a09941, type: 3}
+  - {fileID: 8300000, guid: 774ab0178b78f4e428a4477645c2e907, type: 3}
+  - {fileID: 8300000, guid: 094f0e22d28c6fc47996a1a50e4f4332, type: 3}
+  - {fileID: 8300000, guid: 4bf37a9f493839445a7715fe9057de18, type: 3}
+  - {fileID: 8300000, guid: 6f69cf6a99c408f4699b1519b8cb6825, type: 3}

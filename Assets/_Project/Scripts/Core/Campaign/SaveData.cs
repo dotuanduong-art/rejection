@@ -39,6 +39,8 @@ namespace Rejection.Core
         public int maxHp = 5;
         /// Mảnh áo vá đã nhặt (1..7). Đủ 7 mới mở được E4.
         public List<int> fragments = new List<int>();
+        /// Pin đèn pin (0..1). Save cũ không có trường này thì JsonUtility giữ giá trị mặc định.
+        public float battery = 0.6f;
 
         public void AddFragment(int n) { if (!fragments.Contains(n)) fragments.Add(n); }
 

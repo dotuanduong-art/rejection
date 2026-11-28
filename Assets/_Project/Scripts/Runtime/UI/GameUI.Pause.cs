@@ -7,7 +7,7 @@ using UnityEngine.UI;
 
 namespace Rejection
 {
-    /// Âm lượng tổng + độ nhạy chuột, lưu PlayerPrefs.
+    /// Âm lượng tổng, độ nhạy chuột, độ sáng; lưu PlayerPrefs.
     public static class GameSettings
     {
         public static float Volume
@@ -20,6 +20,13 @@ namespace Rejection
         {
             get => PlayerPrefs.GetFloat("sensitivity", 1f);
             set => PlayerPrefs.SetFloat("sensitivity", Mathf.Clamp(value, 0.2f, 3f));
+        }
+
+        /// Cộng vào phơi sáng hậu kỳ (−0.5…+0.5): màn hình tối hay sáng quá thì chỉnh ở đây.
+        public static float Brightness
+        {
+            get => PlayerPrefs.GetFloat("brightness", 0f);
+            set { PlayerPrefs.SetFloat("brightness", Mathf.Clamp(Mathf.Round(value * 10) / 10, -0.5f, 0.5f)); Ps1Camera.ApplyBrightness(); }
         }
 
         public static void Apply() => AudioListener.volume = Volume;
@@ -51,7 +58,7 @@ namespace Rejection
             bg.raycastTarget = false;
             pause.transform.SetSiblingIndex(fade.transform.GetSiblingIndex());
             Text("PauseTitle", bodyFont, new Vector2(0.5f, 0.8f), Vector2.zero, 64, Blood, pause.transform).text = "Tạm dừng";
-            pauseItems = new TextMeshProUGUI[5];
+            pauseItems = new TextMeshProUGUI[6];
             for (int i = 0; i < pauseItems.Length; i++)
                 pauseItems[i] = Text("PauseItem" + i, bodyFont, new Vector2(0.5f, 0.6f), new Vector2(0, -i * 70), 42, Bone, pause.transform);
             journal = Text("Journal", bodyFont, new Vector2(0.5f, 0.5f), Vector2.zero, 34, Bone, pause.transform);
@@ -84,6 +91,7 @@ namespace Rejection
                 "Nhật ký",
                 $"Âm lượng   <  {Mathf.RoundToInt(GameSettings.Volume * 100)}%  >",
                 $"Độ nhạy chuột   <  {GameSettings.Sensitivity:0.0}  >",
+                $"Độ sáng   <  {GameSettings.Brightness:+0.0;-0.0;0.0}  >",
                 "Về menu chính",
             };
             for (int i = 0; i < pauseItems.Length; i++)
@@ -128,16 +136,17 @@ namespace Rejection
                         {
                             // Bấm nửa trái/phải của dòng chỉnh số = giảm/tăng.
                             RectTransformUtility.ScreenPointToLocalPointInRectangle(pauseItems[i].rectTransform, mouse.position.ReadValue(), null, out var lp);
-                            if (i == 2 || i == 3) step = lp.x < 0 ? -1 : 1; else go = true;
+                            if (i >= 2 && i <= 4) step = lp.x < 0 ? -1 : 1; else go = true;
                         }
                     }
             if (step != 0 && pauseSel == 2) GameSettings.Volume += step * 0.1f;
             if (step != 0 && pauseSel == 3) GameSettings.Sensitivity += step * 0.1f;
+            if (step != 0 && pauseSel == 4) GameSettings.Brightness += step * 0.1f;
             if (go)
             {
                 if (pauseSel == 0) { ClosePause(false); return; }
                 if (pauseSel == 1) showJournal = true;
-                if (pauseSel == 4) { ClosePause(true); return; }
+                if (pauseSel == 5) { ClosePause(true); return; }
             }
             RefreshPause();
         }
@@ -165,7 +174,7 @@ namespace Rejection
             picture.color = Color.white;
             foreach (var l in lines)
             {
-                pictureCaption.text = l;
+                pictureCaption.text = Clean(l);
                 float said = AutoAdvance ? 0 : Voice(StripSpeaker(l));
                 yield return new WaitForSecondsRealtime(AutoAdvance ? 0.05f : Mathf.Max(2.2f + l.Length * 0.045f, said + 0.5f));
             }

@@ -48,6 +48,9 @@ namespace Rejection.EditorTools
                 g => Load<AudioClip>(AssetDatabase.GUIDToAssetPath(g)));
             a.mirrorFace = Load<Texture2D>(Tex + "/mirror_face.png");
             a.memoryPatch1 = Load<Texture2D>(Tex + "/memory_patch1.png");
+            a.familyPhoto = Load<Texture2D>(Tex + "/family_photo.png");
+            a.porchMemory = Load<Texture2D>(Tex + "/memory_porch.png");
+            a.groupPhoto = Load<Texture2D>(Tex + "/group_photo.png");
             string f = Models + "/Furniture/";
             a.chair = Load<GameObject>(f + "chair.fbx"); a.chairTex = Load<Texture2D>(f + "chair128x128.png");
             a.couch = Load<GameObject>(f + "couch.fbx"); a.couchTex = Load<Texture2D>(f + "couch256x256.png");
@@ -57,9 +60,17 @@ namespace Rejection.EditorTools
             a.vase = Load<GameObject>(f + "vase.fbx"); a.vaseTex = Load<Texture2D>(f + "vase128x128.png");
             a.desmond = Load<GameObject>(Models + "/Desmond/psx-male-character.fbx");
             a.desmondTex = Load<Texture2D>(Models + "/Desmond/desmond-texture.png");
-            a.kenney = System.Array.ConvertAll(AssetDatabase.FindAssets("t:Model", new[] { Models + "/Kenney" }),
-                g => Load<GameObject>(AssetDatabase.GUIDToAssetPath(g)));
+            // FBX (t:Model) và .glb (glTFast nhập thành GameObject) trong Kenney + External; tra theo tên file.
+            var paths = new System.Collections.Generic.HashSet<string>();
+            foreach (var g in AssetDatabase.FindAssets("t:Model", new[] { Models + "/Kenney", Models + "/External" })) paths.Add(AssetDatabase.GUIDToAssetPath(g));
+            foreach (var g in AssetDatabase.FindAssets("t:GameObject", new[] { Models + "/External" }))
+            {
+                var p = AssetDatabase.GUIDToAssetPath(g);
+                if (p.EndsWith(".glb")) paths.Add(p);
+            }
+            a.kenney = System.Linq.Enumerable.ToArray(System.Linq.Enumerable.Select(paths, p => Load<GameObject>(p)));
             a.foodTex = Load<Texture2D>(Models + "/Kenney/food_colormap.png");
+            a.graveTex = Load<Texture2D>(Models + "/External/OilLantern/Textures/colormap.png");   // atlas màu chung của Kenney Graveyard Kit
             EditorUtility.SetDirty(a);
             AssetDatabase.SaveAssets();
             return a;
@@ -78,7 +89,7 @@ namespace Rejection.EditorTools
             ti.filterMode = FilterMode.Point;
             ti.mipmapEnabled = true;
             ti.maxTextureSize = 512;
-            ti.wrapMode = assetPath.Contains("painting") || assetPath.Contains("tex_door") || assetPath.Contains("cult_book") ? TextureWrapMode.Clamp : TextureWrapMode.Repeat;
+            ti.wrapMode = assetPath.Contains("painting") || assetPath.Contains("family_photo") || assetPath.Contains("group_photo") || assetPath.Contains("memory_porch") || assetPath.Contains("tex_door") || assetPath.Contains("cult_book") ? TextureWrapMode.Clamp : TextureWrapMode.Repeat;
         }
 
         void OnPreprocessModel()
